@@ -1,0 +1,8 @@
+{
+  "name": "ArborIntel: Smart Tree & Biodiversity Dashboard",
+  "description": "A high-fidelity IoT monitoring system for campus tree health and bird activity, integrating ESP32 sensor data with Gemini AI for predictive maintenance and ecological insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
